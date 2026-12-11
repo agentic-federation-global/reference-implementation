@@ -1,0 +1,22 @@
+name: Proposal
+description: Propose a technical, documentation, research, or governance change.
+body:
+  - type: markdown
+    attributes:
+      value: Keep confidential material and vulnerability details in the approved private channel.
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective and scope
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria and evidence
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Interoperability, privacy, and governance implications

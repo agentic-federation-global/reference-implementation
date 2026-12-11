@@ -1,0 +1,18 @@
+name: Problem report
+description: Report a documentation problem or a non-security defect.
+body:
+  - type: markdown
+    attributes:
+      value: Use SECURITY.md for security reports. Use synthetic examples.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Affected version, observed behavior, and expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Safe reproduction steps or a documentation reference
+    validations:
+      required: true
